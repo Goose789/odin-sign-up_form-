@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "norse";
+  src: url("./norse/Norse.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "norse";
+  src: url("./norse/Norsebold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    flex: 1;
+    justify-content: space-between;
+    padding-top: 10%;
+    padding-bottom: 1%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-image: url("Images/photo-1585202900225-6d3ac20a6962.avif");
+    background-size: cover;
+    background-position: center;
+}
+
+.sidebar > div {
+    width: 100%;
+    padding : 10px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0 0 0 / 50%);
+    align-items: center;
+}
+
+.logo {
+    height: clamp(1rem, 6vw, 7rem);
+    width: auto;
+    object-fit: contain;
+}
+
+#odin {
+    font-family: norse, sans-serif;
+    font-weight: bold;
+    font-size: clamp(1rem, 5vw, 7rem);
+    color: white;
+    margin:0;
+
+}
+
+.credit, .credit_link {
+    color: white;
+    font-size: 10px;
+}
+
+.flex2 {
+    flex: 2;
+}
+
