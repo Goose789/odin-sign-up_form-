@@ -90,6 +90,38 @@ body {
     color: #0A0A0A;
 }
 
+.right-middle-div {
+    padding-block: clamp(1rem, 1vw, 4rem);
+}
+
+.form-inputs {
+    display: flex;
+    flex-direction: column;
+}
+
+.columns {
+    min-width: 100%;
+    display: flex;
+    gap: 30px;
+}
+
+.first-column, .second-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input {
+    width: clamp(200px, 400px, 600px);
+    height: clamp(2px, 25px, 100px);
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+}
+
+.form-title {
+    padding-bottom: clamp(1rem, 1vw, 4rem);
+    font-size: 20px;
+}
 
 
 
