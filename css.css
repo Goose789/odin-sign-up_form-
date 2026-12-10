@@ -74,12 +74,13 @@ body {
     min-height: 100vh;     
 }
 
-.flex2 > div {
-    flex : 1;
-    padding-inline: clamp(1rem, 4vw, 4rem);
+.right-top-div, .right-middle-div, .right-bottom-div {
+    padding-left: clamp(1rem, 4vw, 4rem);
+    padding-right: clamp(1rem, 20vw, 20rem);
 }
 
 .right-top-div {
+    flex: 1;
     font-size: 14px;
     background-color: #F9FAFB;
     display: flex;
@@ -90,8 +91,13 @@ body {
     color: #0A0A0A;
 }
 
+form {
+    flex: 2;
+}
+
 .right-middle-div {
-    padding-block: clamp(1rem, 1vw, 4rem);
+    padding-block: clamp(1rem, 2vw, 4rem);
+    box-shadow: 0 2px 3px -2px #555;
 }
 
 .form-inputs {
@@ -116,6 +122,12 @@ input {
     height: clamp(2px, 25px, 100px);
     border: 1px solid lightgrey;
     border-radius: 4px;
+    padding-left: 10px;
+}
+
+label {
+    font-size: 14px;
+    letter-spacing: 0.1em;
 }
 
 .form-title {
@@ -123,5 +135,29 @@ input {
     font-size: 20px;
 }
 
+input:focus {
+    outline: none;
+    border: 2px solid deepskyblue;
+}
 
+.right-bottom-div {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
 
+button {
+    background-color: darkolivegreen;
+    color: white;
+    font-weight: bold;
+    width: 250px;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.log-in {
+    text-decoration: none;
+    color: darkolivegreen;
+}
